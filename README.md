@@ -6,6 +6,12 @@ Firebase service account exploitation script. Enumerates data across Firebase se
 
 Service accounts with admin-level roles (e.g. `firebase-adminsdk`) bypass all Firebase security rules, granting unrestricted access to services such as Auth, Realtime Database, Firestore, Storage.
 
+## Why
+
+Have you ever found a `firebase-adminsdk-xxx@my-project.iam.gserviceaccount.com` and a `-----BEGIN PRIVATE KEY-----` hardcoded in an APK file but didn't know what to do with it? Or perhaps you've spent way too much time digging through Firebase REST API documentation trying to figure out what parameters and endpoints are required to make valid requests.
+
+This tool lets you immediately show impact when you find these service accounts — enumerate users, create/delete users, list databases, list storage files, and more.
+
 ## Install
 
 ```bash
