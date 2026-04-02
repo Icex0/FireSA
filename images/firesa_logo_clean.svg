@@ -1,0 +1,35 @@
+<svg width="100%" viewBox="0 0 680 280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+  </defs>
+
+  <!-- Subtle horizontal rule top -->
+  <line x1="40" y1="44" x2="640" y2="44" stroke="#FF6B2B" stroke-width="0.5" opacity="0.4" style="--darkreader-inline-stroke: var(--darkreader-border-ff6b2b, #a63200);;fill:rgb(0, 0, 0);stroke:rgb(255, 107, 43);color:rgb(251, 251, 254);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.4;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto" data-darkreader-inline-stroke=""/>
+
+  <!-- FIRE text -->
+  <text x="100" y="152" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="86" font-weight="700" fill="#FF6B2B" letter-spacing="-2" style="--darkreader-inline-fill: var(--darkreader-text-ff6b2b, #ff7438);;fill:rgb(255, 107, 43);stroke:none;color:rgb(251, 251, 254);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;JetBrains Mono&quot;, &quot;Courier New&quot;, monospace;font-size:86px;font-weight:700;text-anchor:start;dominant-baseline:auto" data-darkreader-inline-fill="">FIRE</text>
+
+  <!-- SA text -->
+  <text x="353" y="152" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="86" font-weight="700" fill="#FFFFFF" letter-spacing="-2" opacity="0.92" style="--darkreader-inline-fill: var(--darkreader-text-ffffff, #e8e6e3);;fill:rgb(255, 255, 255);stroke:none;color:rgb(251, 251, 254);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.92;font-family:&quot;JetBrains Mono&quot;, &quot;Courier New&quot;, monospace;font-size:86px;font-weight:700;text-anchor:start;dominant-baseline:auto" data-darkreader-inline-fill="">SA</text>
+
+  <!-- Thin separator line between FIRE and SA -->
+  <line x1="346" y1="80" x2="346" y2="158" stroke="#FF6B2B" stroke-width="0.75" opacity="0.5" style="--darkreader-inline-stroke: var(--darkreader-border-ff6b2b, #a63200);;fill:rgb(0, 0, 0);stroke:rgb(255, 107, 43);color:rgb(251, 251, 254);stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.5;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto" data-darkreader-inline-stroke=""/>
+
+  <!-- Tagline -->
+  <text x="100" y="188" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="12" font-weight="400" fill="#FF6B2B" letter-spacing="3.5" opacity="0.75" style="--darkreader-inline-fill: var(--darkreader-text-ff6b2b, #ff7438);;fill:rgb(255, 107, 43);stroke:none;color:rgb(251, 251, 254);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.75;font-family:&quot;JetBrains Mono&quot;, &quot;Courier New&quot;, monospace;font-size:12px;font-weight:400;text-anchor:start;dominant-baseline:auto" data-darkreader-inline-fill="">FIREBASE SERVICE ACCOUNT POST-EXPLOITER</text>
+
+  <!-- Bottom rule -->
+  <line x1="40" y1="212" x2="640" y2="212" stroke="#FF6B2B" stroke-width="0.5" opacity="0.4" style="--darkreader-inline-stroke: var(--darkreader-border-ff6b2b, #a63200);;fill:rgb(0, 0, 0);stroke:rgb(255, 107, 43);color:rgb(251, 251, 254);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.4;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto" data-darkreader-inline-stroke=""/>
+
+  <!-- Corner brackets — top left -->
+  <polyline points="40,68 40,44 64,44" fill="none" stroke="#FF6B2B" stroke-width="1.2" opacity="0.6" style="--darkreader-inline-stroke: var(--darkreader-text-ff6b2b, #ff7438);;fill:none;stroke:rgb(255, 107, 43);color:rgb(251, 251, 254);stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.6;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto" data-darkreader-inline-stroke=""/>
+  <!-- Corner brackets — top right -->
+  <polyline points="616,68 616,44 592,44" fill="none" stroke="#FF6B2B" stroke-width="1.2" opacity="0.6" style="--darkreader-inline-stroke: var(--darkreader-text-ff6b2b, #ff7438);;fill:none;stroke:rgb(255, 107, 43);color:rgb(251, 251, 254);stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.6;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto" data-darkreader-inline-stroke=""/>
+  <!-- Corner brackets — bottom left -->
+  <polyline points="40,188 40,212 64,212" fill="none" stroke="#FF6B2B" stroke-width="1.2" opacity="0.6" style="--darkreader-inline-stroke: var(--darkreader-text-ff6b2b, #ff7438);;fill:none;stroke:rgb(255, 107, 43);color:rgb(251, 251, 254);stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.6;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto" data-darkreader-inline-stroke=""/>
+  <!-- Corner brackets — bottom right -->
+  <polyline points="616,188 616,212 592,212" fill="none" stroke="#FF6B2B" stroke-width="1.2" opacity="0.6" style="--darkreader-inline-stroke: var(--darkreader-text-ff6b2b, #ff7438);;fill:none;stroke:rgb(255, 107, 43);color:rgb(251, 251, 254);stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.6;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto" data-darkreader-inline-stroke=""/>
+
+  <!-- Small version label -->
+  <text x="617" y="230" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="10" font-weight="400" fill="#FF6B2B" text-anchor="end" opacity="0.4" style="--darkreader-inline-fill: var(--darkreader-text-ff6b2b, #ff7438);;fill:rgb(255, 107, 43);stroke:none;color:rgb(251, 251, 254);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.4;font-family:&quot;JetBrains Mono&quot;, &quot;Courier New&quot;, monospace;font-size:10px;font-weight:400;text-anchor:end;dominant-baseline:auto" data-darkreader-inline-fill="">v1.0.0</text>
+</svg>

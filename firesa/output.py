@@ -1,5 +1,9 @@
 """Shared output helpers."""
 
+import colorama
+
+colorama.init()
+
 GREEN = "\033[92m"
 RED = "\033[91m"
 YELLOW = "\033[93m"

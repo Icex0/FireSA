@@ -1,18 +1,15 @@
 # firesa
 
-Firebase service account exploitation script. Enumerates data across Firebase services using a leaked service account's `client_email` and `private_key`. Can be used to create a quick PoC. It does not have all possible API calls implemented.
+![FireSA Logo](images/firesa_logo_clean.svg)
 
-Service accounts with admin-level roles (e.g. `firebase-adminsdk`) bypass all Firebase security rules, granting unrestricted access to Auth, Realtime Database, Firestore, Storage, and IAM.
+Firebase service account exploitation script. Enumerates data across Firebase services using a leaked service account's `client_email` and `private_key`. Can be used to create a quick PoC. It does not have all possible API calls implemented but it has enough to show impact.
+
+Service accounts with admin-level roles (e.g. `firebase-adminsdk`) bypass all Firebase security rules, granting unrestricted access to services such as Auth, Realtime Database, Firestore, Storage.
 
 ## Install
 
 ```bash
-uv tool install tools/firesa
-```
-
-Or with pip:
-```bash
-pip install tools/firesa
+uv tool install --force .
 ```
 
 ## Usage
@@ -60,6 +57,10 @@ firesa --service-account EMAIL --private-key KEY [options]
 | `--bucket NAME` | Override storage bucket name |
 | `--json` | Output raw JSON |
 | `--proxy`, `-x` | HTTP proxy (e.g. `http://127.0.0.1:8080`) |
+
+### Permissions output
+
+<img src="images/permissions.png" width="600"/>
 
 ## Examples
 
