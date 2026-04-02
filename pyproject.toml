@@ -1,0 +1,17 @@
+[project]
+name = "firesa"
+version = "0.1.0"
+description = "Firebase service account exploitation tool — enumerate users and check IAM permissions"
+requires-python = ">=3.9"
+dependencies = [
+    "PyJWT>=2.0.0",
+    "cryptography>=3.0",
+    "requests>=2.20.0",
+]
+
+[project.scripts]
+firesa = "firesa.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
