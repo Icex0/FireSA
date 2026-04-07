@@ -1,4 +1,4 @@
-# firesa
+# FireSA
 
 ![FireSA Logo](images/firesa_logo_clean.svg)
 
